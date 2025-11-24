@@ -1,0 +1,93 @@
+/* Reset dasar dan font, disarankan oleh AI */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #71b7e6, #9b59b6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: #333;
+}
+
+.container {
+    background: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    width: 90%;
+    max-width: 400px;
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 20px;
+    color: #9b59b6;
+}
+
+.search-box {
+    display: flex;
+    margin-bottom: 30px;
+}
+
+#city-input {
+    flex-grow: 1;
+    padding: 10px 15px;
+    border: 2px solid #ccc;
+    border-radius: 8px 0 0 8px;
+    font-size: 16px;
+    outline: none;
+}
+
+#search-button {
+    padding: 10px 15px;
+    border: none;
+    background: #71b7e6;
+    color: white;
+    cursor: pointer;
+    border-radius: 0 8px 8px 0;
+    transition: background 0.3s;
+}
+
+#search-button:hover {
+    background: #5a9edb;
+}
+
+.weather-result {
+    min-height: 150px;
+    padding: 20px;
+    border: 1px solid #eee;
+    border-radius: 10px;
+    background: #f9f9f9;
+}
+
+.weather-result h2 {
+    color: #4CAF50;
+    margin-bottom: 10px;
+}
+
+.weather-result p {
+    font-size: 18px;
+    margin: 5px 0;
+}
+
+.error-message {
+    color: red;
+    font-weight: bold;
+}
+
+.initial-message {
+    color: #6c757d;
+    font-style: italic;
+}
+
+.footer {
+    margin-top: 20px;
+    font-size: 12px;
+    color: #aaa;
+}
